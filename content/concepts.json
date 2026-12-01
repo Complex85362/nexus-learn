@@ -1,0 +1,8 @@
+{
+    "concepts": [
+        {"id":"atomic-values", "name":"Atomic values", "prerequisites":[]},
+        {"id":"partial-dependency", "name":"Partial Dependency", "prerequisites":["atomic-values"]},
+        {"id":"transitive-dependency", "name":"Transitive Dependency", "prerequisites":["partial-dependency"]},
+        {"id":"third-normal-form", "name":"Third Normal Form", "prerequisites":["transitive-dependency"]}
+    ]
+}
